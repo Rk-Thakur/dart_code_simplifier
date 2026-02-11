@@ -6,7 +6,7 @@ Thank you for your interest in contributing! This document provides guidelines a
 
 ### Reporting Bugs
 
-1. Check if the bug has already been reported in [Issues](https://github.com/yourusername/dart_code_simplifier/issues)
+1. Check if the bug has already been reported in [Issues](https://github.com/Rk-Thakur/dart_code_simplifier/issues)
 2. If not, create a new issue with:
    - Clear description of the bug
    - Steps to reproduce
@@ -38,7 +38,7 @@ Thank you for your interest in contributing! This document provides guidelines a
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/dart_code_simplifier.git
+git clone https://github.com/Rk-Thakur/dart_code_simplifier.git
 cd dart_code_simplifier
 
 # Get dependencies

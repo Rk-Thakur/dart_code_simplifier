@@ -1,9 +1,9 @@
 name: dart_code_simplifier
 description: An intelligent AST-based Dart and Flutter code simplifier with 60+ simplification rules that automatically refactors code to be more readable, concise, and idiomatic.
 version: 1.0.0
-homepage: https://github.com/yourusername/dart_code_simplifier
-repository: https://github.com/yourusername/dart_code_simplifier
-issue_tracker: https://github.com/yourusername/dart_code_simplifier/issues
+homepage: https://github.com/Rk-Thakur/dart_code_simplifier
+repository: https://github.com/Rk-Thakur/dart_code_simplifier
+issue_tracker: https://github.com/Rk-Thakur/dart_code_simplifier/issues
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
