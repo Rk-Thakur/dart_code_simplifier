@@ -1,3 +1,15 @@
+## 1.0.1
+
+### Documentation Improvements
+
+- Added comprehensive dartdoc comments to public API elements
+- Added library-level documentation to main export file
+- Added documentation to core classes: `SimplificationRule`, `DartCodeSimplifier`, `SimplifierVisitor`
+- Added documentation to utility classes: `SourceEdit`, `SimplificationMetrics`
+- Added documentation to rule classes: `BooleanReturnRule` and other rule implementations
+- Enabled `public_member_api_docs` lint rule to enforce documentation standards
+- Improved pub.dev documentation score to meet 20%+ threshold
+
 ## 1.0.0
 
 Initial release of Dart Code Simplifier.
