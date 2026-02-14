@@ -1,4 +1,4 @@
-/// Metrics for tracking simplification results
+/// Metrics for tracking how a piece of code changed during simplification.
 class SimplificationMetrics {
   final int linesBefore;
   final int linesAfter;

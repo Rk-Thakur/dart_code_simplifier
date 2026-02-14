@@ -13,11 +13,11 @@
 
 include: package:lints/recommended.yaml
 
-# Uncomment the following section to specify additional rules.
-
-# linter:
-#   rules:
-#     - camel_case_types
+linter:
+  rules:
+    # Encourage documenting public APIs. This also helps pub.dev's
+    # documentation score and makes the library easier to use.
+    - public_member_api_docs
 
 # analyzer:
 #   exclude:

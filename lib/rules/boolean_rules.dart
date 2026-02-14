@@ -4,7 +4,12 @@ import 'simplification_rule.dart';
 import 'package:analyzer/dart/ast/ast.dart';
 import 'package:analyzer/dart/ast/token.dart';
 
-/// Simplifies: if (x) { return true; } else { return false; } -> return x;
+/// Simplification rules for boolean expressions and conditions.
+///
+/// These rules cover common patterns such as redundant `if` statements
+/// returning booleans, double negation, and comparisons to `true`/`false`.
+
+/// Simplifies `if (x) { return true; } else { return false; }` into `return x;`.
 class BooleanReturnRule implements SimplificationRule {
   @override
   SimplificationLevel get level => SimplificationLevel.safe;
@@ -89,7 +94,7 @@ class BooleanReturnRule implements SimplificationRule {
   }
 }
 
-/// Simplifies: !!x -> x
+/// Simplifies double negation expressions such as `!!x` into `x`.
 class DoubleNegationRule implements SimplificationRule {
   @override
   SimplificationLevel get level => SimplificationLevel.safe;
@@ -117,7 +122,7 @@ class DoubleNegationRule implements SimplificationRule {
   }
 }
 
-/// Simplifies: x == true -> x
+/// Simplifies comparisons to the `true` literal, e.g. `x == true` → `x`.
 class ComparisonToTrueRule implements SimplificationRule {
   @override
   SimplificationLevel get level => SimplificationLevel.safe;
@@ -154,7 +159,7 @@ class ComparisonToTrueRule implements SimplificationRule {
   }
 }
 
-/// Simplifies: x == false -> !x
+/// Simplifies comparisons to the `false` literal, e.g. `x == false` → `!x`.
 class ComparisonToFalseRule implements SimplificationRule {
   @override
   SimplificationLevel get level => SimplificationLevel.safe;
@@ -191,7 +196,7 @@ class ComparisonToFalseRule implements SimplificationRule {
   }
 }
 
-/// Simplifies: condition ? true : false -> condition
+/// Simplifies ternary boolean expressions like `condition ? true : false` into `condition`.
 class TernaryBooleanRule implements SimplificationRule {
   @override
   SimplificationLevel get level => SimplificationLevel.safe;

@@ -2,14 +2,21 @@ import 'package:analyzer/dart/ast/ast.dart';
 import '../rules/simplification_rule.dart';
 import '../utils/source_edit.dart';
 
+/// AST visitor that applies a collection of [SimplificationRule]s.
+///
+/// This visitor walks the AST, asking each rule whether it can apply to
+/// the current node. When a rule matches, it records a [SourceEdit] and
+/// a corresponding explanation and skips visiting that node's children.
 class SimplifierVisitor {
   final List<SimplificationRule> rules;
   final List<SourceEdit> edits = [];
   final List<String> explanations = [];
   final Set<AstNode> _processedNodes = {};
 
+  /// Creates a new visitor that will use the given [rules].
   SimplifierVisitor(this.rules);
 
+  /// Starts visiting the given AST [node].
   void visit(AstNode node) {
     _visitNode(node);
   }

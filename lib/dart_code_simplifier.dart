@@ -1,3 +1,8 @@
+/// Main library entry point for the Dart Code Simplifier.
+///
+/// This library exposes the core AST-based simplification engine, all
+/// built-in simplification rules, and supporting utilities such as
+/// source edits, metrics, and diff helpers.
 library;
 
 export 'engine/simplifier.dart';
