@@ -128,9 +128,10 @@ class InlineVariableRule implements SimplificationRule {
     if (returnStmt.expression is! SimpleIdentifier) return false;
     
     final returnId = returnStmt.expression as SimpleIdentifier;
-    // Compare identifier names (both are Strings in this analyzer version)
+    // Compare identifier names - convert both to String
     final returnName = returnId.name;
-    final variableName = variable.name;
+    // variable.name is a Token, so get its lexeme (the actual string)
+    final variableName = variable.name.lexeme;
     return returnName == variableName;
   }
 

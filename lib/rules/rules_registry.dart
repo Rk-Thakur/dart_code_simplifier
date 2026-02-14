@@ -13,7 +13,12 @@ import 'type_rules.dart';
 import 'simplification_rule.dart';
 import '../engine/simplifier.dart';
 
+/// Registry of all available simplification rules.
+///
+/// This class provides access to all simplification rules organized by
+/// category and allows filtering rules by [SimplificationLevel].
 class RuleRegistry {
+  /// All available simplification rules.
   static List<SimplificationRule> all = [
     // Boolean Rules (5)
     BooleanReturnRule(),
@@ -102,6 +107,10 @@ class RuleRegistry {
     SetConstructorToLiteralRule(),
   ];
 
+  /// Returns all rules that can be applied at the given [level] or lower.
+  ///
+  /// Rules are filtered based on their [SimplificationRule.level] property,
+  /// returning only rules that are safe to apply at the specified level.
   static List<SimplificationRule> byLevel(SimplificationLevel level) {
     return all.where((r) => r.level.index <= level.index).toList();
   }

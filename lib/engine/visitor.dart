@@ -8,8 +8,11 @@ import '../utils/source_edit.dart';
 /// the current node. When a rule matches, it records a [SourceEdit] and
 /// a corresponding explanation and skips visiting that node's children.
 class SimplifierVisitor {
+  /// The list of simplification rules to apply.
   final List<SimplificationRule> rules;
+  /// The list of source edits collected during AST traversal.
   final List<SourceEdit> edits = [];
+  /// The list of explanations for each applied rule.
   final List<String> explanations = [];
   final Set<AstNode> _processedNodes = {};
 

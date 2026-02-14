@@ -10,9 +10,12 @@ import '../utils/metrics.dart';
 /// * [moderate] – additional structural cleanups that are generally safe.
 /// * [aggressive] – bolder refactorings that may require manual review.
 enum SimplificationLevel {
-  safe,      // Guaranteed no behavioral change
-  moderate,  // Likely safe, minor structural change
-  aggressive // May require developer review
+  /// Guaranteed no behavioral change
+  safe,
+  /// Likely safe, minor structural change
+  moderate,
+  /// May require developer review
+  aggressive,
 }
 
 /// High‑level API for simplifying Dart source code.
@@ -26,6 +29,7 @@ enum SimplificationLevel {
 /// print(result.metrics);
 /// ```
 class DartCodeSimplifier {
+  /// The simplification level to use when applying rules.
   final SimplificationLevel level;
 
   /// Creates a new [DartCodeSimplifier] for the given [level].
